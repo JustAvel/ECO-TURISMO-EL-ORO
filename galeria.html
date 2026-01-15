@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galería fotográfica de los paisajes, fauna y experiencias de ecoturismo en El Oro, Ecuador. Descubre la belleza natural de nuestra provincia.">
+  <title>Galería | Ecoturismo El Oro - Ecuador</title>
+  
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/galeria.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="header header--dark" id="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <div class="header__logo-icon"><i class="fas fa-leaf"></i></div>
+        <span class="header__logo-text">Eco<span>turismo</span> El Oro</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="rutas.html" class="nav__link">Rutas</a></li>
+          <li class="nav__item"><a href="biodiversidad.html" class="nav__link">Biodiversidad</a></li>
+          <li class="nav__item"><a href="patrimonio.html" class="nav__link">Patrimonio</a></li>
+          <li class="nav__item"><a href="sostenibilidad.html" class="nav__link">Sostenibilidad</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="galeria.html" class="nav__link active">Galería</a></li>
+          <li class="nav__item"><a href="calendario.html" class="nav__link">Calendario</a></li>
+          <li class="nav__item"><a href="contacto.html" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="calendario.html" class="btn btn--primary header__cta">
+        <i class="fas fa-calendar-alt"></i>
+        Reservar Tour
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop -->
+  <div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+  
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+    <ul class="mobile-nav__list">
+      <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link">Inicio</a></li>
+      <li class="mobile-nav__item"><a href="rutas.html" class="mobile-nav__link">Rutas</a></li>
+      <li class="mobile-nav__item"><a href="biodiversidad.html" class="mobile-nav__link">Biodiversidad</a></li>
+      <li class="mobile-nav__item"><a href="patrimonio.html" class="mobile-nav__link">Patrimonio</a></li>
+      <li class="mobile-nav__item"><a href="sostenibilidad.html" class="mobile-nav__link">Sostenibilidad</a></li>
+      <li class="mobile-nav__item"><a href="blog.html" class="mobile-nav__link">Blog</a></li>
+      <li class="mobile-nav__item"><a href="galeria.html" class="mobile-nav__link active">Galería</a></li>
+      <li class="mobile-nav__item"><a href="calendario.html" class="mobile-nav__link">Calendario</a></li>
+      <li class="mobile-nav__item"><a href="contacto.html" class="mobile-nav__link">Contacto</a></li>
+    </ul>
+    <a href="calendario.html" class="btn btn--primary mobile-nav__cta">
+      <i class="fas fa-calendar-alt"></i>
+      Reservar Tour
+    </a>
+    <div class="mobile-nav__social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero page-hero--galeria">
+    <div class="page-hero__overlay"></div>
+    <div class="container">
+      <h1 class="page-hero__title">Galería Fotográfica</h1>
+      <p class="page-hero__subtitle">Imágenes que capturan la esencia de El Oro</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main">
+    
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+      <div class="container">
+        <div class="gallery-filters__wrapper">
+          <div class="gallery-filters__categories">
+            <button class="gallery-filter__btn active" data-filter="all">
+              <i class="fas fa-th"></i> Todas
+            </button>
+            <button class="gallery-filter__btn" data-filter="paisajes">
+              <i class="fas fa-mountain"></i> Paisajes
+            </button>
+            <button class="gallery-filter__btn" data-filter="fauna">
+              <i class="fas fa-dove"></i> Fauna
+            </button>
+            <button class="gallery-filter__btn" data-filter="flora">
+              <i class="fas fa-leaf"></i> Flora
+            </button>
+            <button class="gallery-filter__btn" data-filter="cultura">
+              <i class="fas fa-landmark"></i> Cultura
+            </button>
+            <button class="gallery-filter__btn" data-filter="aventura">
+              <i class="fas fa-hiking"></i> Aventura
+            </button>
+          </div>
+          
+          <div class="gallery-filters__view">
+            <button class="gallery-view__btn active" data-view="grid" aria-label="Vista cuadrícula">
+              <i class="fas fa-th-large"></i>
+            </button>
+            <button class="gallery-view__btn" data-view="masonry" aria-label="Vista mampostería">
+              <i class="fas fa-columns"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Las imágenes se cargan dinámicamente -->
+        </div>
+        
+        <div class="gallery-load-more" id="loadMore" style="display: none;">
+          <button class="btn btn--secondary">
+            <i class="fas fa-plus"></i> Cargar más imágenes
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Stats -->
+    <section class="gallery-stats">
+      <div class="container">
+        <div class="gallery-stats__grid">
+          <div class="gallery-stat">
+            <i class="fas fa-camera"></i>
+            <span class="gallery-stat__number" data-count="250">0</span>
+            <span class="gallery-stat__label">Fotografías</span>
+          </div>
+          <div class="gallery-stat">
+            <i class="fas fa-map-marker-alt"></i>
+            <span class="gallery-stat__number" data-count="15">0</span>
+            <span class="gallery-stat__label">Ubicaciones</span>
+          </div>
+          <div class="gallery-stat">
+            <i class="fas fa-users"></i>
+            <span class="gallery-stat__number" data-count="12">0</span>
+            <span class="gallery-stat__label">Fotógrafos</span>
+          </div>
+          <div class="gallery-stat">
+            <i class="fas fa-heart"></i>
+            <span class="gallery-stat__number" data-count="4500">0</span>
+            <span class="gallery-stat__label">Favoritos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Submit Photo CTA -->
+    <section class="gallery-cta">
+      <div class="container">
+        <div class="gallery-cta__content">
+          <div class="gallery-cta__icon">
+            <i class="fas fa-camera-retro"></i>
+          </div>
+          <div class="gallery-cta__text">
+            <h2>¿Tienes fotos increíbles de El Oro?</h2>
+            <p>Comparte tus mejores capturas con nuestra comunidad y ayúdanos a mostrar la belleza de nuestra provincia.</p>
+          </div>
+          <button class="btn btn--primary" id="submitPhotoBtn">
+            <i class="fas fa-upload"></i> Subir Fotografía
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+    <button class="lightbox__close" aria-label="Cerrar visor">
+      <i class="fas fa-times"></i>
+    </button>
+    
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Imagen anterior">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Imagen siguiente">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+    
+    <div class="lightbox__content">
+      <figure class="lightbox__figure">
+        <img src="" alt="" class="lightbox__image" id="lightboxImage">
+        <figcaption class="lightbox__caption" id="lightboxCaption">
+          <h3 class="lightbox__title"></h3>
+          <p class="lightbox__description"></p>
+          <div class="lightbox__meta">
+            <span class="lightbox__location"><i class="fas fa-map-marker-alt"></i></span>
+            <span class="lightbox__photographer"><i class="fas fa-camera"></i></span>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+    
+    <div class="lightbox__actions">
+      <button class="lightbox__action" data-action="like" aria-label="Me gusta">
+        <i class="far fa-heart"></i>
+        <span class="lightbox__action-count">0</span>
+      </button>
+      <button class="lightbox__action" data-action="share" aria-label="Compartir">
+        <i class="fas fa-share-alt"></i>
+      </button>
+      <button class="lightbox__action" data-action="download" aria-label="Descargar">
+        <i class="fas fa-download"></i>
+      </button>
+    </div>
+    
+    <div class="lightbox__thumbnails" id="lightboxThumbnails">
+      <!-- Miniaturas se generan dinámicamente -->
+    </div>
+  </div>
+
+  <!-- Upload Photo Modal -->
+  <div class="modal" id="uploadModal" role="dialog" aria-modal="true" aria-labelledby="uploadModalTitle">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+      <div class="modal__header">
+        <h2 class="modal__title" id="uploadModalTitle">Subir Fotografía</h2>
+        <button class="modal__close" aria-label="Cerrar">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <form id="uploadForm" class="upload-form">
+          <div class="upload-form__dropzone" id="dropzone">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>Arrastra tu imagen aquí o</p>
+            <label class="btn btn--secondary">
+              Seleccionar archivo
+              <input type="file" accept="image/*" id="fileInput" hidden>
+            </label>
+            <span class="upload-form__hint">JPG, PNG o WEBP. Máximo 5MB</span>
+          </div>
+          
+          <div class="upload-form__preview" id="uploadPreview" style="display: none;">
+            <img src="" alt="Vista previa" id="previewImage">
+            <button type="button" class="upload-form__remove" id="removeImage">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          
+          <div class="form-group">
+            <label for="photoTitle">Título *</label>
+            <input type="text" id="photoTitle" name="titulo" required placeholder="Describe brevemente la imagen">
+          </div>
+          
+          <div class="form-group">
+            <label for="photoCategory">Categoría *</label>
+            <select id="photoCategory" name="categoria" required>
+              <option value="">Seleccionar categoría</option>
+              <option value="paisajes">Paisajes</option>
+              <option value="fauna">Fauna</option>
+              <option value="flora">Flora</option>
+              <option value="cultura">Cultura</option>
+              <option value="aventura">Aventura</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="photoLocation">Ubicación</label>
+            <input type="text" id="photoLocation" name="ubicacion" placeholder="¿Dónde fue tomada?">
+          </div>
+          
+          <div class="form-group">
+            <label for="photoDescription">Descripción</label>
+            <textarea id="photoDescription" name="descripcion" rows="3" placeholder="Cuéntanos más sobre esta foto..."></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="photographerName">Tu nombre</label>
+            <input type="text" id="photographerName" name="fotografo" placeholder="Para darte crédito">
+          </div>
+          
+          <div class="form-actions">
+            <button type="button" class="btn btn--secondary" id="cancelUpload">Cancelar</button>
+            <button type="submit" class="btn btn--primary">
+              <i class="fas fa-upload"></i> Subir Fotografía
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <div class="footer__logo-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <span class="footer__logo-text">Eco<span>turismo</span> El Oro</span>
+          </a>
+          <p class="footer__description">
+            Descubre la biodiversidad única de El Oro a través de experiencias 
+            de turismo sostenible que benefician a las comunidades locales.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Explora</h4>
+          <ul class="footer__links">
+            <li><a href="rutas.html">Rutas Ecológicas</a></li>
+            <li><a href="biodiversidad.html">Biodiversidad</a></li>
+            <li><a href="patrimonio.html">Patrimonio Cultural</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Información</h4>
+          <ul class="footer__links">
+            <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+            <li><a href="calendario.html">Calendario de Rutas</a></li>
+            <li><a href="contacto.html#faq">Preguntas Frecuentes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Contacto</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Machala, El Oro, Ecuador</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+593999123456">+593 999 123 456</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@ecoturismo-eloro.com">info@ecoturismo-eloro.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Lun - Sáb: 8:00 - 18:00</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2026 Ecoturismo El Oro. Todos los derechos reservados.
+        </p>
+        <div class="footer__legal">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/galeria.js"></script>
+</body>
+</html>

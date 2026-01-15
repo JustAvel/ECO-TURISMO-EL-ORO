@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog de ecoturismo en El Oro. Artículos sobre naturaleza, cultura y viajes sostenibles.">
+  <meta name="keywords" content="blog ecoturismo, artículos naturaleza Ecuador, viajes sostenibles">
+  
+  <title>Blog | Ecoturismo El Oro</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+  
+  <!-- Header -->
+  <header class="header header--dark" id="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <div class="header__logo-icon"><i class="fas fa-leaf"></i></div>
+        <span class="header__logo-text">Eco<span>turismo</span> El Oro</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="rutas.html" class="nav__link">Rutas</a></li>
+          <li class="nav__item"><a href="biodiversidad.html" class="nav__link">Biodiversidad</a></li>
+          <li class="nav__item"><a href="patrimonio.html" class="nav__link">Patrimonio</a></li>
+          <li class="nav__item"><a href="sostenibilidad.html" class="nav__link">Sostenibilidad</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link active">Blog</a></li>
+          <li class="nav__item"><a href="galeria.html" class="nav__link">Galería</a></li>
+          <li class="nav__item"><a href="calendario.html" class="nav__link">Calendario</a></li>
+          <li class="nav__item"><a href="contacto.html" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="calendario.html" class="btn btn--primary header__cta">
+        <i class="fas fa-calendar-alt"></i>
+        Reservar Tour
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop -->
+  <div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+  
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+    <ul class="mobile-nav__list">
+      <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link">Inicio</a></li>
+      <li class="mobile-nav__item"><a href="rutas.html" class="mobile-nav__link">Rutas</a></li>
+      <li class="mobile-nav__item"><a href="biodiversidad.html" class="mobile-nav__link">Biodiversidad</a></li>
+      <li class="mobile-nav__item"><a href="patrimonio.html" class="mobile-nav__link">Patrimonio</a></li>
+      <li class="mobile-nav__item"><a href="sostenibilidad.html" class="mobile-nav__link">Sostenibilidad</a></li>
+      <li class="mobile-nav__item"><a href="blog.html" class="mobile-nav__link active">Blog</a></li>
+      <li class="mobile-nav__item"><a href="galeria.html" class="mobile-nav__link">Galería</a></li>
+      <li class="mobile-nav__item"><a href="calendario.html" class="mobile-nav__link">Calendario</a></li>
+      <li class="mobile-nav__item"><a href="contacto.html" class="mobile-nav__link">Contacto</a></li>
+    </ul>
+    <a href="calendario.html" class="btn btn--primary mobile-nav__cta">
+      <i class="fas fa-calendar-alt"></i>
+      Reservar Tour
+    </a>
+    <div class="mobile-nav__social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="page-header page-header--blog">
+      <div class="page-header__bg"></div>
+      <div class="page-header__overlay"></div>
+      <div class="container">
+        <div class="page-header__content">
+          <h1 class="page-header__title">Blog</h1>
+          <p class="page-header__description">
+            Historias, guías y consejos para tus aventuras en El Oro
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Blog Content -->
+    <section class="blog-section section">
+      <div class="container">
+        <div class="blog-layout">
+          <!-- Main Content -->
+          <div class="blog-main">
+            <!-- Featured Post -->
+            <article class="featured-post" id="featuredPost">
+              <!-- Loaded dynamically -->
+            </article>
+            
+            <!-- Category Filter -->
+            <div class="blog-filter">
+              <button class="blog-filter__btn active" data-category="all">Todos</button>
+              <button class="blog-filter__btn" data-category="naturaleza">Naturaleza</button>
+              <button class="blog-filter__btn" data-category="aviturismo">Aviturismo</button>
+              <button class="blog-filter__btn" data-category="cultura">Cultura</button>
+              <button class="blog-filter__btn" data-category="guias">Guías</button>
+              <button class="blog-filter__btn" data-category="sostenibilidad">Sostenibilidad</button>
+            </div>
+            
+            <!-- Posts Grid -->
+            <div class="blog-grid" id="blogGrid">
+              <!-- Loaded dynamically -->
+            </div>
+            
+            <!-- Load More -->
+            <div class="blog-load-more" id="loadMore">
+              <button class="btn btn--outline btn--lg">
+                <i class="fas fa-plus"></i> Cargar más artículos
+              </button>
+            </div>
+          </div>
+          
+          <!-- Sidebar -->
+          <aside class="blog-sidebar">
+            <!-- Search -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">Buscar</h3>
+              <div class="sidebar-search">
+                <input type="text" id="blogSearch" placeholder="Buscar artículos..." class="form-control">
+                <button class="sidebar-search__btn" aria-label="Buscar">
+                  <i class="fas fa-search"></i>
+                </button>
+              </div>
+            </div>
+            
+            <!-- Categories -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">Categorías</h3>
+              <ul class="sidebar-categories" id="sidebarCategories">
+                <!-- Loaded dynamically -->
+              </ul>
+            </div>
+            
+            <!-- Popular Posts -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">Más Populares</h3>
+              <div class="sidebar-popular" id="sidebarPopular">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+            
+            <!-- Tags -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">Etiquetas</h3>
+              <div class="sidebar-tags" id="sidebarTags">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+            
+            <!-- Newsletter -->
+            <div class="sidebar-widget sidebar-widget--cta">
+              <div class="sidebar-newsletter">
+                <i class="fas fa-envelope"></i>
+                <h4>Suscríbete</h4>
+                <p>Recibe las últimas noticias y ofertas especiales.</p>
+                <form id="sidebarNewsletter">
+                  <input type="email" placeholder="Tu email..." class="form-control" required>
+                  <button type="submit" class="btn btn--primary btn--block">Suscribirse</button>
+                </form>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <div class="footer__logo-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <span class="footer__logo-text">Eco<span>turismo</span> El Oro</span>
+          </a>
+          <p class="footer__description">
+            Descubre la biodiversidad única de El Oro a través de experiencias 
+            de turismo sostenible que benefician a las comunidades locales.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Explora</h4>
+          <ul class="footer__links">
+            <li><a href="rutas.html">Rutas Ecológicas</a></li>
+            <li><a href="biodiversidad.html">Biodiversidad</a></li>
+            <li><a href="patrimonio.html">Patrimonio Cultural</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Información</h4>
+          <ul class="footer__links">
+            <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+            <li><a href="calendario.html">Calendario de Rutas</a></li>
+            <li><a href="contacto.html#faq">Preguntas Frecuentes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Contacto</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Machala, El Oro, Ecuador</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+593999123456">+593 999 123 456</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@ecoturismo-eloro.com">info@ecoturismo-eloro.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Lun - Sáb: 8:00 - 18:00</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2026 Ecoturismo El Oro. Todos los derechos reservados.
+        </p>
+        <div class="footer__legal">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+  
+  <!-- Scripts -->
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+/* ============================================
+   ECOTURISMO EL ORO - CONTACTO CSS
+   Estilos para la página de contacto
+   ============================================ */
+
+/* === PAGE HEADER === */
+.page-header--contacto {
+  background-image: url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1920');
+}
+
+/* === CONTACT GRID === */
+.contact-grid {
+  display: grid;
+  gap: var(--spacing-2xl);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+}
+
+/* === CONTACT INFO === */
+.contact-info h2 {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--spacing-md);
+}
+
+.contact-info > p {
+  color: var(--color-gris-600);
+  margin-bottom: var(--spacing-xl);
+}
+
+.contact-info__items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.contact-info__item {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.contact-info__icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-verde-bosque) 0%, var(--color-verde-claro) 100%);
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.contact-info__icon i {
+  font-size: var(--text-xl);
+  color: var(--color-blanco);
+}
+
+.contact-info__content h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--spacing-xs);
+}
+
+.contact-info__content p {
+  color: var(--color-gris-600);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.contact-info__content a {
+  color: var(--color-gris-600);
+  transition: color var(--transition-fast);
+}
+
+.contact-info__content a:hover {
+  color: var(--color-verde-bosque);
+}
+
+/* === SOCIAL LINKS === */
+.contact-info__social h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--spacing-md);
+}
+
+.social-links {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.social-link {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-gris-100);
+  border-radius: var(--radius-md);
+  color: var(--color-gris-600);
+  transition: all var(--transition-fast);
+}
+
+.social-link:hover {
+  background-color: var(--color-verde-bosque);
+  color: var(--color-blanco);
+  transform: translateY(-3px);
+}
+
+/* === CONTACT FORM === */
+.contact-form-card {
+  background-color: var(--color-blanco);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-xl);
+}
+
+@media (min-width: 768px) {
+  .contact-form-card {
+    padding: var(--spacing-2xl);
+  }
+}
+
+.contact-form-card h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--spacing-sm);
+}
+
+.contact-form-card > p {
+  color: var(--color-gris-600);
+  margin-bottom: var(--spacing-xl);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+@media (min-width: 480px) {
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.form-group--checkbox {
+  margin-bottom: var(--spacing-lg);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  font-size: var(--text-sm);
+  color: var(--color-gris-600);
+}
+
+.checkbox-label input {
+  display: none;
+}
+
+.checkbox-mark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-gris-300);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+  margin-top: 2px;
+}
+
+.checkbox-mark::after {
+  content: '\f00c';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 10px;
+  color: var(--color-blanco);
+  opacity: 0;
+  transform: scale(0);
+  transition: all var(--transition-fast);
+}
+
+.checkbox-label input:checked + .checkbox-mark {
+  background-color: var(--color-verde-bosque);
+  border-color: var(--color-verde-bosque);
+}
+
+.checkbox-label input:checked + .checkbox-mark::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.checkbox-label a {
+  color: var(--color-verde-bosque);
+  text-decoration: underline;
+}
+
+/* === MAP SECTION === */
+.map-section {
+  height: 400px;
+}
+
+.contact-map {
+  width: 100%;
+  height: 100%;
+}
+
+/* === FAQ SECTION === */
+.faq-grid {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Accordion Styles */
+.accordion__item {
+  background-color: var(--color-blanco);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.accordion__header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-align: left;
+  color: var(--color-gris-800);
+  transition: all var(--transition-fast);
+}
+
+.accordion__header:hover {
+  color: var(--color-verde-bosque);
+}
+
+.accordion__header i {
+  transition: transform var(--transition-fast);
+  color: var(--color-verde-bosque);
+}
+
+.accordion__item.active .accordion__header {
+  color: var(--color-verde-bosque);
+}
+
+.accordion__item.active .accordion__header i {
+  transform: rotate(180deg);
+}
+
+.accordion__content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-normal);
+}
+
+.accordion__item.active .accordion__content {
+  max-height: 500px;
+}
+
+.accordion__content p {
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+  color: var(--color-gris-600);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* === SUCCESS MESSAGE === */
+.contact-success {
+  text-align: center;
+  padding: var(--spacing-2xl);
+}
+
+.contact-success__icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(16, 185, 129, 0.1);
+  border-radius: var(--radius-full);
+  margin: 0 auto var(--spacing-lg);
+}
+
+.contact-success__icon i {
+  font-size: 2rem;
+  color: var(--color-exito);
+}
+
+.contact-success h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--spacing-sm);
+}
+
+.contact-success p {
+  color: var(--color-gris-600);
+  margin-bottom: var(--spacing-lg);
+}

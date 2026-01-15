@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "titulo": "Amanecer en los Manglares de Jambelí",
+    "rutaId": 1,
+    "rutaNombre": "Manglares de Jambelí",
+    "fecha": "2026-01-15",
+    "horaInicio": "05:30",
+    "horaFin": "12:00",
+    "cuposTotales": 12,
+    "cuposDisponibles": 8,
+    "precio": 55,
+    "dificultad": "facil",
+    "descripcion": "Navegación especial al amanecer para observar el despertar de las aves del manglar. Incluye avistamiento de pelícanos, fragatas y garzas en plena actividad matutina.",
+    "queIncluye": ["Transporte en lancha", "Guía naturalista", "Desayuno en la isla", "Binoculares", "Seguro"],
+    "guia": {
+      "nombre": "José Manuel Reyes",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "especialidad": "Biología marina y aves costeras"
+    },
+    "activo": true
+  },
+  {
+    "id": 2,
+    "titulo": "Aviturismo Premium en Buenaventura",
+    "rutaId": 2,
+    "rutaNombre": "Reserva Buenaventura",
+    "fecha": "2026-01-18",
+    "horaInicio": "04:00",
+    "horaFin": "14:00",
+    "cuposTotales": 8,
+    "cuposDisponibles": 3,
+    "precio": 95,
+    "dificultad": "moderado",
+    "descripcion": "Excursión especializada para observadores de aves serios. Enfoque en especies endémicas incluyendo el Pájaro Paraguas Longipéndulo y tucanes andinos.",
+    "queIncluye": ["Transporte 4x4", "Guía ornitólogo experto", "Desayuno y almuerzo gourmet", "Binoculares Swarovski", "Lista de aves personalizada"],
+    "guia": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "especialidad": "Ornitología y aves endémicas del Chocó"
+    },
+    "activo": true
+  },
+  {
+    "id": 3,
+    "titulo": "Puyango: Viaje al Jurásico",
+    "rutaId": 4,
+    "rutaNombre": "Bosque Petrificado de Puyango",
+    "fecha": "2026-01-20",
+    "horaInicio": "07:00",
+    "horaFin": "16:00",
+    "cuposTotales": 20,
+    "cuposDisponibles": 15,
+    "precio": 60,
+    "dificultad": "facil",
+    "descripcion": "Recorrido paleontológico completo por el Bosque Petrificado. Ideal para familias y amantes de la historia natural.",
+    "queIncluye": ["Transporte", "Guía paleontólogo", "Entrada al bosque", "Almuerzo típico", "Material didáctico"],
+    "guia": {
+      "nombre": "Andrea Sánchez",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "especialidad": "Geología y paleontología"
+    },
+    "activo": true
+  },
+  {
+    "id": 4,
+    "titulo": "Zaruma Cultural: Oro, Café y Tradición",
+    "rutaId": 5,
+    "rutaNombre": "Zaruma: Pueblo Mágico",
+    "fecha": "2026-01-22",
+    "horaInicio": "06:00",
+    "horaFin": "18:00",
+    "cuposTotales": 15,
+    "cuposDisponibles": 10,
+    "precio": 75,
+    "dificultad": "facil",
+    "descripcion": "Inmersión cultural completa: visita a minas artesanales, tour arquitectónico, degustación gastronómica y taller de café.",
+    "queIncluye": ["Transporte", "Guía cultural", "Entrada a mina", "Desayuno y almuerzo", "Degustación de café", "Artesanía local de regalo"],
+    "guia": {
+      "nombre": "Roberto Espinoza",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "especialidad": "Historia local y patrimonio cultural"
+    },
+    "activo": true
+  },
+  {
+    "id": 5,
+    "titulo": "Aves Migratorias en Arenillas",
+    "rutaId": 3,
+    "rutaNombre": "Humedales de Arenillas",
+    "fecha": "2026-01-25",
+    "horaInicio": "05:00",
+    "horaFin": "12:00",
+    "cuposTotales": 10,
+    "cuposDisponibles": 6,
+    "precio": 45,
+    "dificultad": "facil",
+    "descripcion": "Temporada alta de aves migratorias. Observación de playeros, espátulas rosadas y otras especies que viajan desde Norteamérica.",
+    "queIncluye": ["Transporte", "Guía especializado", "Refrigerio", "Binoculares", "Lista de especies"],
+    "guia": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "especialidad": "Ornitología y aves migratorias"
+    },
+    "activo": true
+  },
+  {
+    "id": 6,
+    "titulo": "Aventura Extrema: Cascadas de Manuel",
+    "rutaId": 7,
+    "rutaNombre": "Cascadas de Manuel",
+    "fecha": "2026-01-27",
+    "horaInicio": "06:00",
+    "horaFin": "16:00",
+    "cuposTotales": 8,
+    "cuposDisponibles": 5,
+    "precio": 95,
+    "dificultad": "dificil",
+    "descripcion": "Para aventureros: trekking intensivo y rappel en cascadas. Incluye descenso por cascada de 25 metros y baño en pozas naturales.",
+    "queIncluye": ["Transporte 4x4", "Guía de aventura certificado", "Equipo de rappel completo", "Almuerzo energético", "Seguro de aventura"],
+    "guia": {
+      "nombre": "Andrés Guerrero",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "especialidad": "Deportes de aventura y supervivencia"
+    },
+    "activo": true
+  },
+  {
+    "id": 7,
+    "titulo": "Día de Playa en Isla del Amor",
+    "rutaId": 8,
+    "rutaNombre": "Isla del Amor",
+    "fecha": "2026-01-30",
+    "horaInicio": "08:00",
+    "horaFin": "17:00",
+    "cuposTotales": 25,
+    "cuposDisponibles": 18,
+    "precio": 50,
+    "dificultad": "facil",
+    "descripcion": "Jornada de relax y deportes acuáticos en la hermosa Isla del Amor. Kayak, snorkel y el mejor ceviche de la costa.",
+    "queIncluye": ["Transporte en lancha", "Equipo de snorkel y kayak", "Almuerzo de mariscos", "Sombrilla y sillas", "Bebidas"],
+    "guia": {
+      "nombre": "María Fernanda López",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "especialidad": "Biología marina y actividades acuáticas"
+    },
+    "activo": true
+  },
+  {
+    "id": 8,
+    "titulo": "Full Day Buenaventura + Zaruma",
+    "rutaId": 2,
+    "rutaNombre": "Reserva Buenaventura",
+    "fecha": "2026-02-01",
+    "horaInicio": "04:30",
+    "horaFin": "19:00",
+    "cuposTotales": 10,
+    "cuposDisponibles": 7,
+    "precio": 120,
+    "dificultad": "moderado",
+    "descripcion": "Combinación perfecta: aviturismo matutino en Buenaventura seguido de almuerzo y tour cultural en Zaruma.",
+    "queIncluye": ["Transporte premium", "Dos guías especializados", "Desayuno, almuerzo y merienda", "Entradas incluidas", "Fotos profesionales"],
+    "guia": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "especialidad": "Ornitología e historia local"
+    },
+    "activo": true
+  },
+  {
+    "id": 9,
+    "titulo": "Bosque Seco de Santa Rosa",
+    "rutaId": 6,
+    "rutaNombre": "Santa Rosa: Bosque Seco",
+    "fecha": "2026-02-05",
+    "horaInicio": "06:30",
+    "horaFin": "14:00",
+    "cuposTotales": 12,
+    "cuposDisponibles": 9,
+    "precio": 55,
+    "dificultad": "moderado",
+    "descripcion": "Exploración del ecosistema de bosque seco tropical, uno de los más amenazados del planeta. Flora y fauna únicas.",
+    "queIncluye": ["Transporte", "Guía naturalista", "Almuerzo campestre", "Agua y snacks", "Guía de campo"],
+    "guia": {
+      "nombre": "Andrea Sánchez",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "especialidad": "Ecología de bosques secos"
+    },
+    "activo": true
+  },
+  {
+    "id": 10,
+    "titulo": "Fotografía en Jambelí",
+    "rutaId": 1,
+    "rutaNombre": "Manglares de Jambelí",
+    "fecha": "2026-02-08",
+    "horaInicio": "05:00",
+    "horaFin": "18:00",
+    "cuposTotales": 6,
+    "cuposDisponibles": 4,
+    "precio": 85,
+    "dificultad": "facil",
+    "descripcion": "Tour especializado para fotógrafos. Dos salidas (amanecer y atardecer) para capturar la mejor luz en los manglares.",
+    "queIncluye": ["Transporte privado", "Guía fotógrafo profesional", "Comidas completas", "Tips de fotografía", "Edición básica de fotos"],
+    "guia": {
+      "nombre": "María Fernanda López",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "especialidad": "Fotografía de naturaleza"
+    },
+    "activo": true
+  },
+  {
+    "id": 11,
+    "titulo": "Tour Familiar Puyango",
+    "rutaId": 4,
+    "rutaNombre": "Bosque Petrificado de Puyango",
+    "fecha": "2026-02-12",
+    "horaInicio": "08:00",
+    "horaFin": "15:00",
+    "cuposTotales": 25,
+    "cuposDisponibles": 20,
+    "precio": 45,
+    "dificultad": "facil",
+    "descripcion": "Recorrido diseñado para familias con niños. Actividades educativas, búsqueda del tesoro de fósiles y mucha diversión.",
+    "queIncluye": ["Transporte familiar", "Guía pedagógico", "Almuerzo para niños", "Kit de explorador", "Diploma de paleontólogo junior"],
+    "guia": {
+      "nombre": "Andrea Sánchez",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "especialidad": "Educación ambiental"
+    },
+    "activo": true
+  },
+  {
+    "id": 12,
+    "titulo": "Atardecer Romántico Isla del Amor",
+    "rutaId": 8,
+    "rutaNombre": "Isla del Amor",
+    "fecha": "2026-02-14",
+    "horaInicio": "14:00",
+    "horaFin": "20:00",
+    "cuposTotales": 10,
+    "cuposDisponibles": 2,
+    "precio": 90,
+    "dificultad": "facil",
+    "descripcion": "Especial San Valentín: tarde romántica con cena frente al mar, champaña y el atardecer más hermoso de la costa.",
+    "queIncluye": ["Lancha privada", "Cena romántica", "Botella de champaña", "Música en vivo", "Fotografía de recuerdo"],
+    "guia": {
+      "nombre": "José Manuel Reyes",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "especialidad": "Experiencias premium"
+    },
+    "activo": true
+  },
+  {
+    "id": 13,
+    "titulo": "Taller de Café en Zaruma",
+    "rutaId": 5,
+    "rutaNombre": "Zaruma: Pueblo Mágico",
+    "fecha": "2026-02-18",
+    "horaInicio": "07:00",
+    "horaFin": "16:00",
+    "cuposTotales": 12,
+    "cuposDisponibles": 8,
+    "precio": 70,
+    "dificultad": "facil",
+    "descripcion": "Experiencia completa del café: visita a finca, cosecha, procesamiento, tostado y cata profesional.",
+    "queIncluye": ["Transporte", "Guía cafetero", "Almuerzo típico", "Libra de café premium", "Certificado de catador"],
+    "guia": {
+      "nombre": "Roberto Espinoza",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "especialidad": "Cultura cafetera"
+    },
+    "activo": true
+  },
+  {
+    "id": 14,
+    "titulo": "Expedición Científica Buenaventura",
+    "rutaId": 2,
+    "rutaNombre": "Reserva Buenaventura",
+    "fecha": "2026-02-22",
+    "horaInicio": "03:30",
+    "horaFin": "18:00",
+    "cuposTotales": 6,
+    "cuposDisponibles": 4,
+    "precio": 150,
+    "dificultad": "dificil",
+    "descripcion": "Para biólogos y naturalistas serios. Día completo de investigación, monitoreo de especies y contribución a bases de datos científicas.",
+    "queIncluye": ["Transporte", "Científico líder", "Equipo de campo", "Comidas completas", "Certificado de participación"],
+    "guia": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "especialidad": "Investigación ornitológica"
+    },
+    "activo": true
+  },
+  {
+    "id": 15,
+    "titulo": "Tour de Conservación Arenillas",
+    "rutaId": 3,
+    "rutaNombre": "Humedales de Arenillas",
+    "fecha": "2026-02-28",
+    "horaInicio": "06:00",
+    "horaFin": "13:00",
+    "cuposTotales": 15,
+    "cuposDisponibles": 12,
+    "precio": 40,
+    "dificultad": "facil",
+    "descripcion": "Conoce los proyectos de conservación en la reserva. Incluye actividad de voluntariado: limpieza de playa o reforestación.",
+    "queIncluye": ["Transporte", "Guía conservacionista", "Refrigerio orgánico", "Materiales de voluntariado", "Certificado de voluntario"],
+    "guia": {
+      "nombre": "Lucía Morales",
+      "foto": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150",
+      "especialidad": "Conservación y sostenibilidad"
+    },
+    "activo": true
+  }
+]

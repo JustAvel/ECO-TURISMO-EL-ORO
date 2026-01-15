@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "titulo": "Explorando los Manglares de Jambelí: Una Aventura Inolvidable",
+    "slug": "explorando-manglares-jambeli",
+    "autor": {
+      "nombre": "María Fernanda López",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Bióloga marina y fotógrafa de naturaleza"
+    },
+    "fecha": "2025-12-15",
+    "categoria": "Crónicas",
+    "tags": ["manglares", "jambelí", "aves", "ecoturismo", "fotografía"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=1200",
+    "resumen": "Descubre la magia de navegar entre los manglares más biodiversos del sur ecuatoriano, donde pelícanos, fragatas y cangrejos coloridos crean un espectáculo natural único.",
+    "contenido": "<p>El sol apenas despuntaba sobre el horizonte cuando nuestra lancha se adentró en los sinuosos canales del manglar. El silencio solo era interrumpido por el chapoteo del agua contra las raíces aéreas y el ocasional graznido de una garza que emprendía el vuelo.</p><h2>Un Ecosistema Único en el Mundo</h2><p>Los manglares de Jambelí representan uno de los ecosistemas más productivos del planeta. Estas formaciones vegetales, donde el agua dulce se encuentra con el mar, albergan una biodiversidad asombrosa. Durante nuestra travesía de seis horas, documentamos más de 40 especies de aves, incluyendo colonias de pelícanos pardos que anidaban en las copas de los mangles.</p><h2>La Vida en las Raíces</h2><p>Bajo la superficie del agua, las raíces del mangle crean un laberinto que sirve como guardería para decenas de especies de peces, camarones y moluscos. Los pescadores locales nos mostraron las técnicas tradicionales de recolección de conchas, una práctica que ha sustentado a sus familias por generaciones.</p><blockquote>\"El manglar es nuestra vida. Nos da alimento, nos protege de las tormentas y es el hogar de los animales que tanto amamos.\" - Don José, pescador local</blockquote><h2>Recomendaciones para tu Visita</h2><p>Si planeas visitar los manglares de Jambelí, te recomiendo llevar protector solar biodegradable, binoculares para la observación de aves y una cámara con buen zoom. La mejor época para visitar es de junio a noviembre, cuando las aguas están más tranquilas y la visibilidad es óptima.</p>",
+    "tiempoLectura": 5,
+    "vistas": 1247,
+    "likes": 89
+  },
+  {
+    "id": 2,
+    "titulo": "Guía Completa de Aviturismo en la Reserva Buenaventura",
+    "slug": "guia-aviturismo-buenaventura",
+    "autor": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "bio": "Ornitólogo y guía certificado de aviturismo"
+    },
+    "fecha": "2025-12-10",
+    "categoria": "Guías",
+    "tags": ["aviturismo", "buenaventura", "aves endémicas", "bosque nublado", "guía"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1511497584788-876760111969?w=1200",
+    "resumen": "Todo lo que necesitas saber para una experiencia de aviturismo exitosa en uno de los mejores spots de aves de Ecuador.",
+    "contenido": "<p>La Reserva Buenaventura es, sin duda, uno de los destinos más codiciados por los observadores de aves de todo el mundo. Con más de 330 especies registradas, este bosque nublado en las estribaciones de los Andes es un verdadero paraíso ornitológico.</p><h2>Especies Imperdibles</h2><p>El protagonista indiscutible es el <strong>Pájaro Paraguas Longipéndulo</strong>, una de las aves más extrañas y fascinantes del planeta. Con su cresta despeinada y su péndulo de plumas que puede alcanzar 35 centímetros, este pájaro parece salido de un sueño surrealista.</p><h2>Mejor Época para Visitar</h2><p>Aunque la reserva puede visitarse todo el año, los meses de septiembre a noviembre ofrecen las mejores condiciones. Durante este período, muchas especies están en época de reproducción y son más vocales y visibles.</p><h2>Equipo Recomendado</h2><ul><li>Binoculares 8x42 o 10x42</li><li>Cámara con lente de al menos 400mm</li><li>Ropa de colores neutros (verde, marrón, gris)</li><li>Botas impermeables</li><li>Guía de aves del Ecuador</li></ul><h2>Itinerario Sugerido</h2><p>Recomiendo llegar antes del amanecer para aprovechar las primeras horas de luz, cuando la actividad de las aves es máxima. Un recorrido típico incluye los senderos del bosque bajo, las estaciones de alimentación de colibríes y el mirador panorámico.</p>",
+    "tiempoLectura": 7,
+    "vistas": 2156,
+    "likes": 156
+  },
+  {
+    "id": 3,
+    "titulo": "El Bosque Petrificado de Puyango: Un Viaje de 100 Millones de Años",
+    "slug": "bosque-petrificado-puyango",
+    "autor": {
+      "nombre": "Andrea Sánchez",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "bio": "Geóloga y divulgadora científica"
+    },
+    "fecha": "2025-12-05",
+    "categoria": "Biodiversidad",
+    "tags": ["puyango", "fósiles", "paleontología", "historia natural", "bosque seco"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=1200",
+    "resumen": "Camina entre gigantes de piedra que alguna vez fueron araucarias prehistóricas en uno de los yacimientos paleontológicos más importantes del mundo.",
+    "contenido": "<p>Pisar el Bosque Petrificado de Puyango es literalmente caminar sobre historia. Cada tronco petrificado que yace en el suelo es un testigo silencioso de un mundo que existió hace 100 millones de años, cuando los dinosaurios dominaban la Tierra.</p><h2>Un Tesoro Paleontológico</h2><p>El yacimiento contiene más de 500 troncos petrificados visibles, algunos de hasta 15 metros de largo y 2 metros de diámetro. Estos gigantes de piedra pertenecían principalmente a araucarias, parientes de los actuales pinos chilenos.</p><h2>El Proceso de Petrificación</h2><p>La petrificación ocurrió cuando los árboles fueron rápidamente enterrados por sedimentos volcánicos y marinos. El agua rica en minerales gradualmente reemplazó la materia orgánica por sílice, preservando incluso los detalles más finos de la estructura de la madera.</p><h2>Biodiversidad Actual</h2><p>Pero Puyango no es solo fósiles. El bosque tropical seco que rodea el yacimiento alberga más de 130 especies de aves, numerosas orquídeas y una fauna diversa que incluye monos, venados y una gran variedad de reptiles.</p>",
+    "tiempoLectura": 6,
+    "vistas": 1876,
+    "likes": 134
+  },
+  {
+    "id": 4,
+    "titulo": "Zaruma: Donde el Oro se Convirtió en Cultura",
+    "slug": "zaruma-oro-cultura",
+    "autor": {
+      "nombre": "Roberto Espinoza",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "bio": "Historiador y cronista de viajes"
+    },
+    "fecha": "2025-11-28",
+    "categoria": "Cultura",
+    "tags": ["zaruma", "patrimonio", "minería", "gastronomía", "arquitectura"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=1200",
+    "resumen": "Descubre el encanto de un pueblo que transformó la fiebre del oro en un legado arquitectónico y cultural único en Ecuador.",
+    "contenido": "<p>Las calles empedradas de Zaruma guardan historias de aventureros, mineros y soñadores que llegaron buscando fortuna y terminaron creando uno de los pueblos más hermosos del Ecuador.</p><h2>Arquitectura que Cuenta Historias</h2><p>Las casas de madera de Zaruma, con sus elaborados balcones y coloridas fachadas, son un testimonio vivo de la prosperidad que trajo la minería del oro. Cada edificio cuenta una historia: la casa del alcalde, la del comerciante español, la del minero que hizo fortuna.</p><h2>El Tigrillo: Más que un Desayuno</h2><p>No puedes visitar Zaruma sin probar el tigrillo, una preparación de plátano verde majado con huevo y queso que ha trascendido fronteras. Acompañado de café de altura cultivado en las laderas cercanas, es la combinación perfecta para empezar el día.</p><h2>Bajando a las Entrañas de la Tierra</h2><p>Una visita a las minas artesanales te permitirá experimentar de cerca el trabajo de los mineros. Con casco y linterna, descenderás por túneles estrechos donde todavía se extrae oro de manera tradicional.</p>",
+    "tiempoLectura": 5,
+    "vistas": 2341,
+    "likes": 178
+  },
+  {
+    "id": 5,
+    "titulo": "Turismo Responsable: Cómo Ser un Viajero Consciente en El Oro",
+    "slug": "turismo-responsable-el-oro",
+    "autor": {
+      "nombre": "Lucía Morales",
+      "foto": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150",
+      "bio": "Especialista en turismo sostenible"
+    },
+    "fecha": "2025-11-20",
+    "categoria": "Guías",
+    "tags": ["sostenibilidad", "turismo responsable", "consejos", "medio ambiente"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200",
+    "resumen": "Aprende a minimizar tu impacto ambiental mientras maximizas las experiencias positivas en tu viaje por la provincia de El Oro.",
+    "contenido": "<p>El turismo puede ser una fuerza poderosa para la conservación o para la destrucción. La diferencia está en cómo decidimos viajar.</p><h2>Antes de Partir</h2><p>Investiga sobre los destinos que visitarás. Conocer la cultura local, las especies en peligro y los desafíos ambientales te convertirá en un visitante más consciente y respetuoso.</p><h2>Durante tu Viaje</h2><ul><li><strong>Elige operadores certificados:</strong> Busca empresas que reinviertan en la comunidad local.</li><li><strong>Reduce el plástico:</strong> Lleva tu botella reutilizable y bolsas de tela.</li><li><strong>Respeta la fauna:</strong> Mantén distancia de los animales y nunca los alimentes.</li><li><strong>Apoya la economía local:</strong> Compra artesanías directamente de los artesanos.</li></ul><h2>Calculando tu Huella</h2><p>Te invitamos a usar nuestra calculadora de huella de carbono para conocer el impacto de tu viaje y descubrir formas de compensarlo mediante proyectos de reforestación locales.</p>",
+    "tiempoLectura": 4,
+    "vistas": 1567,
+    "likes": 201
+  },
+  {
+    "id": 6,
+    "titulo": "Las Aves Migratorias de Arenillas: Un Espectáculo Natural",
+    "slug": "aves-migratorias-arenillas",
+    "autor": {
+      "nombre": "Carlos Mendoza",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "bio": "Ornitólogo y guía certificado de aviturismo"
+    },
+    "fecha": "2025-11-15",
+    "categoria": "Biodiversidad",
+    "tags": ["aves migratorias", "arenillas", "humedales", "conservación"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+    "resumen": "Cada año, miles de aves viajan desde Norteamérica hasta los humedales de Arenillas. Descubre este increíble fenómeno natural.",
+    "contenido": "<p>Cuando el otoño llega al hemisferio norte, millones de aves emprenden uno de los viajes más extraordinarios de la naturaleza. Muchas de ellas tienen como destino los humedales de la Reserva Ecológica Arenillas.</p><h2>Viajeros Incansables</h2><p>Playeros, chorlos, gaviotas y otras aves acuáticas recorren hasta 15,000 kilómetros desde sus zonas de anidación en Alaska y Canadá hasta nuestras costas. Los humedales de Arenillas ofrecen el refugio perfecto: abundante alimento y aguas tranquilas.</p><h2>Especies Destacadas</h2><p>Entre octubre y marzo puedes observar espátulas rosadas, flamencos, zarapitos y decenas de especies de playeros. El espectáculo de miles de aves alimentándose al atardecer es simplemente sobrecogedor.</p><h2>Un Ecosistema en Peligro</h2><p>Los humedales costeros están desapareciendo rápidamente en todo el mundo. Proteger lugares como Arenillas es crucial para la supervivencia de estas especies que dependen de sitios de descanso durante sus épicas migraciones.</p>",
+    "tiempoLectura": 5,
+    "vistas": 1234,
+    "likes": 112
+  },
+  {
+    "id": 7,
+    "titulo": "Gastronomía Orense: Sabores que Cuentan Historias",
+    "slug": "gastronomia-orense",
+    "autor": {
+      "nombre": "Patricia Vera",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+      "bio": "Chef y cronista gastronómica"
+    },
+    "fecha": "2025-11-08",
+    "categoria": "Cultura",
+    "tags": ["gastronomía", "tigrillo", "mariscos", "tradiciones", "recetas"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200",
+    "resumen": "Un recorrido por los sabores más auténticos de la provincia de El Oro, desde los mariscos de la costa hasta el café de altura de Zaruma.",
+    "contenido": "<p>La gastronomía de El Oro es un reflejo de su geografía diversa: mar, manglar, valles y montañas se unen en una propuesta culinaria única.</p><h2>Del Mar a la Mesa</h2><p>En Puerto Bolívar, los ceviches de concha negra y camarón se preparan con recetas que han pasado de generación en generación. El secreto está en la frescura: los mariscos llegan directamente de la lancha a la cocina.</p><h2>El Tigrillo Zarumeño</h2><p>Este plato icónico combina plátano verde majado, huevo revuelto y queso. Cada familia tiene su receta secreta, pero todas coinciden en que debe servirse caliente y acompañado de café recién colado.</p><h2>Café de Altura</h2><p>Las laderas de Zaruma producen uno de los mejores cafés del Ecuador. El clima fresco y los suelos volcánicos dan lugar a un grano con notas florales y chocolatadas que ha ganado reconocimiento internacional.</p>",
+    "tiempoLectura": 4,
+    "vistas": 1890,
+    "likes": 145
+  },
+  {
+    "id": 8,
+    "titulo": "Fotografiando la Vida Silvestre en El Oro: Tips de un Profesional",
+    "slug": "fotografia-vida-silvestre-el-oro",
+    "autor": {
+      "nombre": "María Fernanda López",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Bióloga marina y fotógrafa de naturaleza"
+    },
+    "fecha": "2025-11-01",
+    "categoria": "Guías",
+    "tags": ["fotografía", "vida silvestre", "tips", "equipo", "técnicas"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=1200",
+    "resumen": "Consejos prácticos para capturar imágenes espectaculares de la fauna y flora de la provincia de El Oro.",
+    "contenido": "<p>Fotografiar vida silvestre requiere paciencia, conocimiento y el equipo adecuado. Después de años recorriendo El Oro con mi cámara, comparto contigo mis mejores consejos.</p><h2>Conoce a tu Sujeto</h2><p>Antes de salir al campo, investiga sobre el comportamiento de las especies que quieres fotografiar. Saber a qué hora están más activas, qué comen y dónde descansan aumentará dramáticamente tus posibilidades de éxito.</p><h2>Equipo Recomendado</h2><ul><li>Cámara con buen rendimiento ISO alto</li><li>Lente telefoto 100-400mm o 150-600mm</li><li>Trípode ligero pero estable</li><li>Ropa de camuflaje o colores neutros</li></ul><h2>La Luz lo es Todo</h2><p>Las mejores fotos se toman durante la \"hora dorada\": la primera hora después del amanecer y la última antes del atardecer. La luz suave y cálida de estos momentos transforma cualquier imagen.</p><h2>Ética Fotográfica</h2><p>Nunca persigas, alimentes o molestes a los animales por una foto. Las mejores imágenes vienen de la paciencia y el respeto por la vida silvestre.</p>",
+    "tiempoLectura": 6,
+    "vistas": 2567,
+    "likes": 234
+  },
+  {
+    "id": 9,
+    "titulo": "Cascadas Secretas de El Oro: Rutas Poco Conocidas",
+    "slug": "cascadas-secretas-el-oro",
+    "autor": {
+      "nombre": "Andrés Guerrero",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "bio": "Guía de aventura y explorador"
+    },
+    "fecha": "2025-10-25",
+    "categoria": "Crónicas",
+    "tags": ["cascadas", "aventura", "trekking", "naturaleza", "exploración"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200",
+    "resumen": "Descubre las cascadas más espectaculares y menos visitadas de la provincia de El Oro, joyas escondidas entre la vegetación.",
+    "contenido": "<p>Lejos de los circuitos turísticos tradicionales, El Oro esconde cascadas de ensueño que muy pocos han tenido el privilegio de conocer. Te llevo a descubrirlas.</p><h2>Cascada El Velo de la Novia</h2><p>Ubicada en las montañas de Atahualpa, esta caída de agua de 40 metros debe su nombre a la forma etérea que adquiere cuando el viento dispersa sus aguas. El camino de acceso requiere unas 3 horas de caminata moderada.</p><h2>Cascadas de Manuel</h2><p>Un sistema de siete caídas de agua consecutivas que se pueden recorrer con equipo de rappel. La más alta alcanza los 25 metros y tiene una poza cristalina perfecta para nadar.</p><h2>Preparación Esencial</h2><p>Estas rutas requieren buena condición física y equipo adecuado. Siempre ve acompañado de un guía local y avisa a alguien sobre tu itinerario. La montaña es generosa pero demanda respeto.</p>",
+    "tiempoLectura": 5,
+    "vistas": 1456,
+    "likes": 167
+  },
+  {
+    "id": 10,
+    "titulo": "El Cacao de El Oro: Del Árbol a la Barra de Chocolate",
+    "slug": "cacao-el-oro-chocolate",
+    "autor": {
+      "nombre": "Patricia Vera",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+      "bio": "Chef y cronista gastronómica"
+    },
+    "fecha": "2025-10-18",
+    "categoria": "Cultura",
+    "tags": ["cacao", "chocolate", "agricultura", "tradiciones", "agroturismo"],
+    "imagenDestacada": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=1200",
+    "resumen": "Visita las fincas de cacao fino de aroma y aprende el proceso artesanal que convierte estas semillas mágicas en chocolate de clase mundial.",
+    "contenido": "<p>Ecuador es cuna del cacao fino de aroma, y El Oro tiene algunas de las mejores fincas del país. Te invito a conocer el fascinante mundo detrás de cada barra de chocolate.</p><h2>El Cacao Nacional</h2><p>La variedad \"Nacional\" o \"Arriba\" es considerada el cacao más fino del mundo. Sus notas florales y frutales lo distinguen de cualquier otro, y El Oro tiene las condiciones perfectas para su cultivo.</p><h2>De la Pepa a la Pasta</h2><p>El proceso incluye fermentación, secado, tostado, descascarillado y molienda. Cada paso influye en el sabor final. Las fincas de El Oro ofrecen recorridos donde puedes participar en cada etapa.</p><h2>Chocolate Bean-to-Bar</h2><p>Pequeños productores locales han comenzado a elaborar chocolate artesanal de alta calidad. Visitarlos es apoyar un modelo de negocio que beneficia directamente a las familias campesinas.</p>",
+    "tiempoLectura": 4,
+    "vistas": 1678,
+    "likes": 156
+  }
+]

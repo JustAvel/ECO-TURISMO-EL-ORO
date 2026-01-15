@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laura Martínez",
+    "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+    "ubicacion": "Quito, Ecuador",
+    "ruta": "Manglares de Jambelí",
+    "comentario": "Una experiencia transformadora. Nunca imaginé que El Oro tuviera tanta biodiversidad. Los guías son increíblemente conocedores y apasionados. ¡Volveré pronto!",
+    "rating": 5,
+    "fecha": "2025-11-15"
+  },
+  {
+    "id": 2,
+    "nombre": "Michael Thompson",
+    "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+    "ubicacion": "California, USA",
+    "ruta": "Reserva Buenaventura",
+    "comentario": "As a birdwatcher, Buenaventura exceeded all my expectations. I saw the Umbrellabird on my first morning! The guides knew every species and their calls. World-class birding!",
+    "rating": 5,
+    "fecha": "2025-10-28"
+  },
+  {
+    "id": 3,
+    "nombre": "Carmen Rodríguez",
+    "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+    "ubicacion": "Guayaquil, Ecuador",
+    "ruta": "Zaruma: Pueblo Mágico",
+    "comentario": "Zaruma me robó el corazón. La arquitectura, la comida, el café... todo es auténtico. Sentí que viajé en el tiempo. El tigrillo más delicioso que he probado.",
+    "rating": 5,
+    "fecha": "2025-11-02"
+  },
+  {
+    "id": 4,
+    "nombre": "Hans Weber",
+    "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+    "ubicacion": "Berlín, Alemania",
+    "ruta": "Bosque Petrificado de Puyango",
+    "comentario": "Increíble yacimiento paleontológico. Como geólogo, estoy impresionado por la conservación de los fósiles. Una joya que merece más reconocimiento internacional.",
+    "rating": 5,
+    "fecha": "2025-09-20"
+  },
+  {
+    "id": 5,
+    "nombre": "Ana Lucía Vega",
+    "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+    "ubicacion": "Cuenca, Ecuador",
+    "ruta": "Cascadas de Manuel",
+    "comentario": "¡Adrenalina pura! El rappel en la cascada fue el punto alto del viaje. Los guías son muy profesionales y el almuerzo en medio del bosque fue espectacular.",
+    "rating": 5,
+    "fecha": "2025-10-10"
+  },
+  {
+    "id": 6,
+    "nombre": "David Chen",
+    "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+    "ubicacion": "Toronto, Canadá",
+    "ruta": "Isla del Amor",
+    "comentario": "Perfect getaway! Crystal clear waters, delicious seafood, and the most beautiful sunset I've ever seen. My wife and I can't wait to come back.",
+    "rating": 5,
+    "fecha": "2025-11-25"
+  }
+]

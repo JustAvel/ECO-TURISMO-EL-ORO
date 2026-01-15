@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contáctanos para planificar tu aventura de ecoturismo en El Oro, Ecuador.">
+  <meta name="keywords" content="contacto ecoturismo, reservas tours El Oro, información turística">
+  
+  <title>Contacto | Ecoturismo El Oro</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/contacto.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+  
+  <!-- Header -->
+  <header class="header header--dark" id="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <div class="header__logo-icon"><i class="fas fa-leaf"></i></div>
+        <span class="header__logo-text">Eco<span>turismo</span> El Oro</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="rutas.html" class="nav__link">Rutas</a></li>
+          <li class="nav__item"><a href="biodiversidad.html" class="nav__link">Biodiversidad</a></li>
+          <li class="nav__item"><a href="patrimonio.html" class="nav__link">Patrimonio</a></li>
+          <li class="nav__item"><a href="sostenibilidad.html" class="nav__link">Sostenibilidad</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="galeria.html" class="nav__link">Galería</a></li>
+          <li class="nav__item"><a href="calendario.html" class="nav__link">Calendario</a></li>
+          <li class="nav__item"><a href="contacto.html" class="nav__link active">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="calendario.html" class="btn btn--primary header__cta">
+        <i class="fas fa-calendar-alt"></i>
+        Reservar Tour
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop -->
+  <div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+  
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+    <ul class="mobile-nav__list">
+      <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link">Inicio</a></li>
+      <li class="mobile-nav__item"><a href="rutas.html" class="mobile-nav__link">Rutas</a></li>
+      <li class="mobile-nav__item"><a href="biodiversidad.html" class="mobile-nav__link">Biodiversidad</a></li>
+      <li class="mobile-nav__item"><a href="patrimonio.html" class="mobile-nav__link">Patrimonio</a></li>
+      <li class="mobile-nav__item"><a href="sostenibilidad.html" class="mobile-nav__link">Sostenibilidad</a></li>
+      <li class="mobile-nav__item"><a href="blog.html" class="mobile-nav__link">Blog</a></li>
+      <li class="mobile-nav__item"><a href="galeria.html" class="mobile-nav__link">Galería</a></li>
+      <li class="mobile-nav__item"><a href="calendario.html" class="mobile-nav__link">Calendario</a></li>
+      <li class="mobile-nav__item"><a href="contacto.html" class="mobile-nav__link active">Contacto</a></li>
+    </ul>
+    <a href="calendario.html" class="btn btn--primary mobile-nav__cta">
+      <i class="fas fa-calendar-alt"></i>
+      Reservar Tour
+    </a>
+    <div class="mobile-nav__social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="page-header page-header--contacto">
+      <div class="page-header__bg"></div>
+      <div class="page-header__overlay"></div>
+      <div class="container">
+        <div class="page-header__content">
+          <h1 class="page-header__title">Contáctanos</h1>
+          <p class="page-header__description">
+            Estamos aquí para ayudarte a planificar tu próxima aventura en El Oro
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact-section section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <p>Nuestro equipo está listo para responder todas tus preguntas y ayudarte a crear la experiencia perfecta.</p>
+            
+            <div class="contact-info__items">
+              <div class="contact-info__item">
+                <div class="contact-info__icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-info__content">
+                  <h4>Oficina Principal</h4>
+                  <p>Av. 25 de Junio y Rocafuerte<br>Machala, El Oro, Ecuador</p>
+                </div>
+              </div>
+              
+              <div class="contact-info__item">
+                <div class="contact-info__icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="contact-info__content">
+                  <h4>Teléfonos</h4>
+                  <p>
+                    <a href="tel:+593999999999">+593 99 999 9999</a><br>
+                    <a href="tel:+59372969696">+593 7 296 9696</a>
+                  </p>
+                </div>
+              </div>
+              
+              <div class="contact-info__item">
+                <div class="contact-info__icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-info__content">
+                  <h4>Email</h4>
+                  <p>
+                    <a href="mailto:info@ecoturismoeloro.com">info@ecoturismoeloro.com</a><br>
+                    <a href="mailto:reservas@ecoturismoeloro.com">reservas@ecoturismoeloro.com</a>
+                  </p>
+                </div>
+              </div>
+              
+              <div class="contact-info__item">
+                <div class="contact-info__icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-info__content">
+                  <h4>Horario de Atención</h4>
+                  <p>
+                    Lunes a Viernes: 8:00 - 18:00<br>
+                    Sábados: 9:00 - 14:00
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-info__social">
+              <h4>Síguenos en redes</h4>
+              <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="WhatsApp">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="YouTube">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <div class="contact-form-card">
+              <h3>Envíanos un mensaje</h3>
+              <p>Completa el formulario y te responderemos a la brevedad.</p>
+              
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contactName" class="form-label">Nombre completo *</label>
+                    <input type="text" id="contactName" name="nombre" class="form-control" required>
+                    <span class="form-error">Por favor ingresa tu nombre</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="contactEmail" class="form-label">Email *</label>
+                    <input type="email" id="contactEmail" name="email" class="form-control" required>
+                    <span class="form-error">Ingresa un email válido</span>
+                  </div>
+                </div>
+                
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contactPhone" class="form-label">Teléfono</label>
+                    <input type="tel" id="contactPhone" name="telefono" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <label for="contactSubject" class="form-label">Asunto *</label>
+                    <select id="contactSubject" name="asunto" class="form-control" required>
+                      <option value="">Seleccionar</option>
+                      <option value="informacion">Información general</option>
+                      <option value="reservas">Reservas de tours</option>
+                      <option value="grupos">Grupos y eventos</option>
+                      <option value="voluntariado">Voluntariado</option>
+                      <option value="prensa">Prensa y medios</option>
+                      <option value="otro">Otro</option>
+                    </select>
+                    <span class="form-error">Selecciona un asunto</span>
+                  </div>
+                </div>
+                
+                <div class="form-group">
+                  <label for="contactMessage" class="form-label">Mensaje *</label>
+                  <textarea id="contactMessage" name="mensaje" class="form-control" rows="5" required placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+                  <span class="form-error">Por favor escribe tu mensaje</span>
+                </div>
+                
+                <div class="form-group form-group--checkbox">
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="privacidad" required>
+                    <span class="checkbox-mark"></span>
+                    <span>Acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos.</span>
+                  </label>
+                </div>
+                
+                <button type="submit" class="btn btn--primary btn--lg btn--block">
+                  <i class="fas fa-paper-plane"></i> Enviar mensaje
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Map Section -->
+    <section class="map-section">
+      <div id="contactMap" class="contact-map"></div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section section section--light">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__label">Preguntas Frecuentes</span>
+          <h2>¿Tienes dudas?</h2>
+          <p>Aquí respondemos las preguntas más comunes de nuestros visitantes</p>
+        </div>
+        
+        <div class="faq-grid">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Cómo puedo hacer una reserva?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>Puedes hacer una reserva de tres formas: a través de nuestro sitio web en la sección de cada ruta, llamando a nuestros teléfonos de contacto, o enviándonos un mensaje por WhatsApp. Te responderemos en menos de 24 horas.</p>
+              </div>
+            </div>
+            
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Cuál es la política de cancelación?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>Las cancelaciones con más de 48 horas de anticipación reciben reembolso completo. Cancelaciones entre 24-48 horas reciben el 50%. Menos de 24 horas no son reembolsables, pero puedes reprogramar sin costo adicional.</p>
+              </div>
+            </div>
+            
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Qué debo llevar a los tours?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>Recomendamos: ropa cómoda y ligera, protector solar, repelente de insectos, agua, cámara fotográfica, y zapatos adecuados según el tipo de ruta. En cada tour indicamos requerimientos específicos.</p>
+              </div>
+            </div>
+            
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Hay tours para niños?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>¡Sí! La mayoría de nuestras rutas son aptas para familias. Algunas tienen restricciones de edad por seguridad. Los niños menores de 5 años suelen tener entrada gratuita en muchos tours.</p>
+              </div>
+            </div>
+            
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Ofrecen tours privados?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>Sí, ofrecemos tours privados y personalizados para grupos, empresas, instituciones educativas y eventos especiales. Contáctanos para cotización personalizada.</p>
+              </div>
+            </div>
+            
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>¿Los tours incluyen alimentación?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="accordion__content">
+                <p>Depende del tour. Los tours de día completo generalmente incluyen almuerzo. Los detalles de lo que incluye cada tour están especificados en la descripción de cada ruta.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <div class="footer__logo-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <span class="footer__logo-text">Eco<span>turismo</span> El Oro</span>
+          </a>
+          <p class="footer__description">
+            Descubre la biodiversidad única de El Oro a través de experiencias 
+            de turismo sostenible que benefician a las comunidades locales.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Explora</h4>
+          <ul class="footer__links">
+            <li><a href="rutas.html">Rutas Ecológicas</a></li>
+            <li><a href="biodiversidad.html">Biodiversidad</a></li>
+            <li><a href="patrimonio.html">Patrimonio Cultural</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Información</h4>
+          <ul class="footer__links">
+            <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+            <li><a href="calendario.html">Calendario de Rutas</a></li>
+            <li><a href="contacto.html#faq">Preguntas Frecuentes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Contacto</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Machala, El Oro, Ecuador</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+593999123456">+593 999 123 456</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@ecoturismo-eloro.com">info@ecoturismo-eloro.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Lun - Sáb: 8:00 - 18:00</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2026 Ecoturismo El Oro. Todos los derechos reservados.
+        </p>
+        <div class="footer__legal">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+  
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contacto.js"></script>
+</body>
+</html>

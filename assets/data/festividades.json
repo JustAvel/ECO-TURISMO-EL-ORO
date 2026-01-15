@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Fiesta de la Virgen de la Merced",
+    "fecha": "24 de Septiembre",
+    "mes": 9,
+    "ubicacion": "Zaruma",
+    "descripcion": "Celebración religiosa con procesiones, música tradicional y ferias artesanales que reúne a toda la comunidad zarumeña.",
+    "duracion": "3 días"
+  },
+  {
+    "id": 2,
+    "nombre": "Carnaval de Machala",
+    "fecha": "Febrero/Marzo",
+    "mes": 2,
+    "ubicacion": "Machala",
+    "descripcion": "Colorido carnaval con desfiles, comparsas, elección de reina y conciertos que llenan de alegría la capital orense.",
+    "duracion": "4 días"
+  },
+  {
+    "id": 3,
+    "nombre": "Feria Mundial del Banano",
+    "fecha": "25 de Septiembre",
+    "mes": 9,
+    "ubicacion": "Machala",
+    "descripcion": "Celebración de la principal actividad económica de la provincia con exposiciones, concursos y elección de la Reina Mundial del Banano.",
+    "duracion": "10 días"
+  },
+  {
+    "id": 4,
+    "nombre": "Festival del Café",
+    "fecha": "Julio",
+    "mes": 7,
+    "ubicacion": "Zaruma",
+    "descripcion": "Celebración del café de altura con catas, concursos de baristas, exposiciones y visitas a fincas cafetaleras.",
+    "duracion": "3 días"
+  },
+  {
+    "id": 5,
+    "nombre": "Día de los Difuntos",
+    "fecha": "2 de Noviembre",
+    "mes": 11,
+    "ubicacion": "Toda la provincia",
+    "descripcion": "Tradición ancestral donde las familias visitan los cementerios y preparan la tradicional colada morada con guaguas de pan.",
+    "duracion": "1 día"
+  },
+  {
+    "id": 6,
+    "nombre": "Provincialización de El Oro",
+    "fecha": "23 de Abril",
+    "mes": 4,
+    "ubicacion": "Machala",
+    "descripcion": "Conmemoración de la creación de la provincia con desfiles cívicos, eventos culturales y reconocimientos ciudadanos.",
+    "duracion": "1 semana"
+  },
+  {
+    "id": 7,
+    "nombre": "Festival de Aves de Buenaventura",
+    "fecha": "Octubre",
+    "mes": 10,
+    "ubicacion": "Piñas",
+    "descripcion": "Festival de aviturismo con competencias de avistamiento, charlas científicas y actividades de conservación.",
+    "duracion": "4 días"
+  },
+  {
+    "id": 8,
+    "nombre": "Fiestas de Santa Rosa",
+    "fecha": "30 de Agosto",
+    "mes": 8,
+    "ubicacion": "Santa Rosa",
+    "descripcion": "Fiestas patronales en honor a Santa Rosa de Lima con actividades religiosas, culturales y deportivas.",
+    "duracion": "5 días"
+  }
+]

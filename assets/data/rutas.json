@@ -1,0 +1,250 @@
+[
+  {
+    "id": 1,
+    "nombre": "Manglares de Jambelí",
+    "slug": "manglares-jambeli",
+    "tipo": "playa",
+    "ubicacion": "Archipiélago de Jambelí",
+    "coordenadas": {
+      "lat": -3.2716,
+      "lng": -80.0167
+    },
+    "descripcionCorta": "Explora los majestuosos manglares y observa pelícanos en su hábitat natural.",
+    "descripcionCompleta": "Sumérgete en el ecosistema de manglar más biodiverso del sur del Ecuador. El Archipiélago de Jambelí te ofrece una experiencia única donde podrás navegar entre canales de manglar, observar colonias de pelícanos, fragatas y garzas, además de conocer la vida de las comunidades pesqueras locales. Incluye visita a criaderos de conchas y degustación de mariscos frescos.",
+    "dificultad": "facil",
+    "duracion": "6 horas",
+    "distancia": "15 km (navegación)",
+    "mejorTemporada": "Junio a Noviembre",
+    "queIncluye": ["Transporte en lancha", "Guía naturalista", "Almuerzo típico", "Equipo de observación de aves", "Seguro de viaje"],
+    "queLlevar": ["Protector solar", "Sombrero", "Ropa cómoda", "Cámara fotográfica", "Repelente de insectos"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=800",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+      "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=800",
+    "precio": 45,
+    "rating": 4.8,
+    "reviews": 127,
+    "atractivos": ["Observación de aves", "Navegación en manglar", "Gastronomía local", "Fotografía de naturaleza"],
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Reserva Buenaventura",
+    "slug": "reserva-buenaventura",
+    "tipo": "bosque",
+    "ubicacion": "Piñas, El Oro",
+    "coordenadas": {
+      "lat": -3.6833,
+      "lng": -79.6833
+    },
+    "descripcionCorta": "Santuario de aves endémicas en el bosque nublado del sur ecuatoriano.",
+    "descripcionCompleta": "La Reserva Buenaventura es un paraíso para los amantes del aviturismo. Con más de 330 especies de aves registradas, incluyendo el emblemático Pájaro Paraguas Longipéndulo y el Tucán Andino, este bosque nublado te cautivará con su biodiversidad. Caminatas guiadas por senderos interpretativos, estaciones de alimentación de colibríes y la posibilidad de avistar especies únicas en el mundo.",
+    "dificultad": "moderado",
+    "duracion": "8 horas",
+    "distancia": "8 km",
+    "mejorTemporada": "Todo el año (mejor Sept-Nov)",
+    "queIncluye": ["Transporte desde Machala", "Guía especializado en aves", "Desayuno y almuerzo", "Binoculares profesionales", "Lista de aves avistadas"],
+    "queLlevar": ["Botas de trekking", "Ropa impermeable", "Binoculares propios (opcional)", "Cámara con zoom", "Agua"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+      "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800",
+      "https://images.unsplash.com/photo-1552083375-1447ce886485?w=800",
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+    "precio": 75,
+    "rating": 4.9,
+    "reviews": 89,
+    "atractivos": ["Aviturismo", "Bosque nublado", "Especies endémicas", "Fotografía de aves"],
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Humedales de Arenillas",
+    "slug": "humedales-arenillas",
+    "tipo": "playa",
+    "ubicacion": "Arenillas, El Oro",
+    "coordenadas": {
+      "lat": -3.5667,
+      "lng": -80.0667
+    },
+    "descripcionCorta": "Reserva ecológica con aves migratorias y paisajes costeros únicos.",
+    "descripcionCompleta": "La Reserva Ecológica Arenillas protege uno de los últimos remanentes de bosque seco tropical costero del Ecuador. Sus humedales son refugio de miles de aves migratorias que viajan desde Norteamérica. Observa flamencos, espátulas rosadas y decenas de especies de playeros mientras aprendes sobre la importancia de estos ecosistemas para la supervivencia de especies amenazadas.",
+    "dificultad": "facil",
+    "duracion": "5 horas",
+    "distancia": "6 km",
+    "mejorTemporada": "Octubre a Marzo (migración)",
+    "queIncluye": ["Transporte", "Guía ornitólogo", "Refrigerio", "Material educativo", "Entrada a la reserva"],
+    "queLlevar": ["Ropa ligera", "Protector solar", "Binoculares", "Libreta de campo", "Zapatos cómodos"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800",
+      "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800",
+      "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "precio": 35,
+    "rating": 4.6,
+    "reviews": 65,
+    "atractivos": ["Aves migratorias", "Humedales", "Bosque seco", "Educación ambiental"],
+    "activo": true
+  },
+  {
+    "id": 4,
+    "nombre": "Bosque Petrificado de Puyango",
+    "slug": "bosque-puyango",
+    "tipo": "bosque",
+    "ubicacion": "Las Lajas - Puyango",
+    "coordenadas": {
+      "lat": -3.8833,
+      "lng": -80.0833
+    },
+    "descripcionCorta": "Viaja millones de años atrás entre árboles petrificados gigantes.",
+    "descripcionCompleta": "El Bosque Petrificado de Puyango es uno de los yacimientos paleontológicos más importantes del mundo. Camina entre troncos petrificados de hasta 15 metros de largo y 2 metros de diámetro que datan de hace 100 millones de años. Además, el bosque tropical seco alberga más de 130 especies de aves, orquídeas y una rica biodiversidad que te dejará sin aliento.",
+    "dificultad": "facil",
+    "duracion": "7 horas",
+    "distancia": "5 km",
+    "mejorTemporada": "Mayo a Diciembre",
+    "queIncluye": ["Transporte", "Guía paleontológico", "Almuerzo", "Entrada al bosque", "Material informativo"],
+    "queLlevar": ["Zapatos de trekking", "Agua", "Cámara", "Sombrero", "Ropa fresca"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=800",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+      "https://images.unsplash.com/photo-1473773508845-188df298d2d1?w=800",
+      "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=800",
+    "precio": 55,
+    "rating": 4.7,
+    "reviews": 156,
+    "atractivos": ["Fósiles", "Paleontología", "Bosque seco", "Historia natural"],
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "Zaruma: Pueblo Mágico",
+    "slug": "zaruma-pueblo-magico",
+    "tipo": "montaña",
+    "ubicacion": "Zaruma, El Oro",
+    "coordenadas": {
+      "lat": -3.6931,
+      "lng": -79.6108
+    },
+    "descripcionCorta": "Arquitectura colonial, minas históricas y el mejor café de altura.",
+    "descripcionCompleta": "Zaruma, declarado Patrimonio Cultural del Ecuador, te transporta a la época de la fiebre del oro. Recorre sus calles empedradas, admira la arquitectura de madera del siglo XIX, visita minas artesanales donde aún se extrae oro y degusta el famoso tigrillo y café de altura. Vistas panorámicas espectaculares, clima primaveral y la calidez de su gente hacen de esta una experiencia inolvidable.",
+    "dificultad": "facil",
+    "duracion": "10 horas",
+    "distancia": "3 km (caminata urbana)",
+    "mejorTemporada": "Todo el año",
+    "queIncluye": ["Transporte", "Guía cultural", "Desayuno típico", "Entrada a mina", "Degustación de café"],
+    "queLlevar": ["Ropa abrigada", "Cámara", "Dinero en efectivo", "Zapatos cómodos"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=800",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+      "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800",
+      "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=800",
+    "precio": 65,
+    "rating": 4.9,
+    "reviews": 203,
+    "atractivos": ["Patrimonio cultural", "Minería artesanal", "Gastronomía", "Arquitectura colonial"],
+    "activo": true
+  },
+  {
+    "id": 6,
+    "nombre": "Santa Rosa: Bosque Seco",
+    "slug": "santa-rosa-bosque-seco",
+    "tipo": "bosque",
+    "ubicacion": "Santa Rosa, El Oro",
+    "coordenadas": {
+      "lat": -3.4500,
+      "lng": -79.9667
+    },
+    "descripcionCorta": "Ecosistema único de bosque seco tropical con fauna silvestre.",
+    "descripcionCompleta": "Descubre el fascinante ecosistema del bosque seco tropical, uno de los más amenazados del planeta. En Santa Rosa podrás observar especies adaptadas a condiciones extremas: ceibos gigantes, iguanas terrestres, venados de cola blanca y una variedad impresionante de aves. Incluye visita a proyectos de conservación comunitaria y aprendizaje sobre restauración ecológica.",
+    "dificultad": "moderado",
+    "duracion": "6 horas",
+    "distancia": "7 km",
+    "mejorTemporada": "Enero a Mayo (época verde)",
+    "queIncluye": ["Transporte", "Guía naturalista", "Almuerzo campestre", "Agua", "Seguro"],
+    "queLlevar": ["Botas", "Protector solar", "Repelente", "Ropa larga", "Cámara"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800",
+      "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=800",
+      "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800",
+    "precio": 50,
+    "rating": 4.5,
+    "reviews": 78,
+    "atractivos": ["Bosque seco", "Fauna silvestre", "Conservación", "Senderismo"],
+    "activo": true
+  },
+  {
+    "id": 7,
+    "nombre": "Cascadas de Manuel",
+    "slug": "cascadas-manuel",
+    "tipo": "montaña",
+    "ubicacion": "Atahualpa, El Oro",
+    "coordenadas": {
+      "lat": -3.5833,
+      "lng": -79.7500
+    },
+    "descripcionCorta": "Aventura entre cascadas cristalinas y bosque subtropical.",
+    "descripcionCompleta": "Una aventura para los amantes del trekking y las aguas cristalinas. Las Cascadas de Manuel ofrecen un recorrido por senderos rodeados de vegetación exuberante hasta llegar a impresionantes caídas de agua donde podrás refrescarte. El tour incluye rappel en cascada para los más aventureros y zonas de baño natural para toda la familia.",
+    "dificultad": "dificil",
+    "duracion": "8 horas",
+    "distancia": "12 km",
+    "mejorTemporada": "Febrero a Junio",
+    "queIncluye": ["Transporte 4x4", "Guía de aventura", "Equipo de rappel", "Almuerzo", "Seguro de aventura"],
+    "queLlevar": ["Traje de baño", "Ropa de cambio", "Zapatos acuáticos", "Toalla", "Cámara acuática"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800",
+      "https://images.unsplash.com/photo-1520962922320-2038eebab146?w=800",
+      "https://images.unsplash.com/photo-1475724017904-b712052c192a?w=800",
+      "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800",
+    "precio": 85,
+    "rating": 4.8,
+    "reviews": 112,
+    "atractivos": ["Cascadas", "Rappel", "Trekking", "Baño natural"],
+    "activo": true
+  },
+  {
+    "id": 8,
+    "nombre": "Isla del Amor",
+    "slug": "isla-del-amor",
+    "tipo": "playa",
+    "ubicacion": "Puerto Bolívar, El Oro",
+    "coordenadas": {
+      "lat": -3.2667,
+      "lng": -80.0000
+    },
+    "descripcionCorta": "Playas vírgenes, deportes acuáticos y atardeceres inolvidables.",
+    "descripcionCompleta": "La Isla del Amor es el destino perfecto para quienes buscan sol, playa y aventura. Sus aguas tranquilas son ideales para kayak, paddle board y snorkel. Disfruta de mariscos frescos en restaurantes frente al mar, relájate en hamacas bajo palmeras y contempla los atardeceres más espectaculares de la costa ecuatoriana. Ideal para parejas y familias.",
+    "dificultad": "facil",
+    "duracion": "8 horas",
+    "distancia": "2 km (isla)",
+    "mejorTemporada": "Junio a Diciembre",
+    "queIncluye": ["Transporte en lancha", "Equipo de snorkel", "Almuerzo de mariscos", "Sombrilla y sillas", "Bebidas"],
+    "queLlevar": ["Traje de baño", "Protector solar", "Toalla", "Gafas de sol", "Dinero extra"],
+    "galeria": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800",
+      "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=800",
+      "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?w=800"
+    ],
+    "imagenPrincipal": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+    "precio": 55,
+    "rating": 4.7,
+    "reviews": 189,
+    "atractivos": ["Playas", "Deportes acuáticos", "Gastronomía marina", "Relax"],
+    "activo": true
+  }
+]

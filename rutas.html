@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora nuestras rutas de ecoturismo en El Oro, Ecuador. Desde playas paradisíacas hasta bosques ancestrales.">
+  <meta name="keywords" content="rutas ecoturismo, tours El Oro, excursiones Ecuador, turismo sostenible">
+  
+  <title>Rutas y Destinos | Ecoturismo El Oro</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/rutas.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+  
+  <!-- Header -->
+  <header class="header header--dark" id="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <div class="header__logo-icon">
+          <i class="fas fa-leaf"></i>
+        </div>
+        <span class="header__logo-text">Eco<span>turismo</span> El Oro</span>
+      </a>
+      
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="index.html" class="nav__link">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="rutas.html" class="nav__link active">Rutas</a>
+          </li>
+          <li class="nav__item">
+            <a href="biodiversidad.html" class="nav__link">Biodiversidad</a>
+          </li>
+          <li class="nav__item">
+            <a href="patrimonio.html" class="nav__link">Patrimonio</a>
+          </li>
+          <li class="nav__item">
+            <a href="sostenibilidad.html" class="nav__link">Sostenibilidad</a>
+          </li>
+          <li class="nav__item">
+            <a href="blog.html" class="nav__link">Blog</a>
+          </li>
+          <li class="nav__item">
+            <a href="galeria.html" class="nav__link">Galería</a>
+          </li>
+          <li class="nav__item">
+            <a href="calendario.html" class="nav__link">Calendario</a>
+          </li>
+          <li class="nav__item">
+            <a href="contacto.html" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+      
+      <a href="calendario.html" class="btn btn--primary header__cta">
+        <i class="fas fa-calendar-check"></i>
+        Reservar
+      </a>
+      
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+  
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav__backdrop"></div>
+  <nav class="mobile-nav" aria-label="Navegación móvil">
+    <ul class="mobile-nav__list">
+      <li class="mobile-nav__item">
+        <a href="index.html" class="mobile-nav__link">Inicio</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="rutas.html" class="mobile-nav__link active">Rutas Ecológicas</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="biodiversidad.html" class="mobile-nav__link">Biodiversidad</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="patrimonio.html" class="mobile-nav__link">Patrimonio Cultural</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="sostenibilidad.html" class="mobile-nav__link">Sostenibilidad</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="blog.html" class="mobile-nav__link">Blog</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="galeria.html" class="mobile-nav__link">Galería</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="calendario.html" class="mobile-nav__link">Calendario</a>
+      </li>
+      <li class="mobile-nav__item">
+        <a href="contacto.html" class="mobile-nav__link">Contacto</a>
+      </li>
+    </ul>
+    <a href="calendario.html" class="btn btn--primary mobile-nav__cta">
+      <i class="fas fa-calendar-check"></i>
+      Reserva tu aventura
+    </a>
+    <div class="mobile-nav__social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="page-header page-header--rutas">
+      <div class="page-header__bg"></div>
+      <div class="page-header__overlay"></div>
+      <div class="container">
+        <div class="page-header__content">
+          <h1 class="page-header__title">Rutas y Destinos</h1>
+          <p class="page-header__description">
+            Descubre los tesoros naturales y culturales de El Oro a través de nuestras rutas cuidadosamente diseñadas
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Filters & Content -->
+    <section class="rutas-section section">
+      <div class="container">
+        <div class="rutas-layout">
+          <!-- Sidebar Filters -->
+          <aside class="rutas-sidebar" id="rutasSidebar">
+            <div class="rutas-sidebar__header">
+              <h3><i class="fas fa-filter"></i> Filtros</h3>
+              <button class="rutas-sidebar__clear" id="clearFilters">Limpiar</button>
+            </div>
+            
+            <!-- Search -->
+            <div class="filter-group">
+              <label for="searchInput" class="filter-group__label">Buscar</label>
+              <div class="filter-group__search">
+                <input type="text" id="searchInput" placeholder="Nombre de ruta..." class="form-control">
+                <i class="fas fa-search"></i>
+              </div>
+            </div>
+            
+            <!-- Tipo de Ruta -->
+            <div class="filter-group">
+              <h4 class="filter-group__title">Tipo de Experiencia</h4>
+              <div class="filter-group__options">
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="tipo" value="playa">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <i class="fas fa-umbrella-beach"></i> Playa y Costa
+                  </span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="tipo" value="bosque">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <i class="fas fa-tree"></i> Bosque y Naturaleza
+                  </span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="tipo" value="montaña">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <i class="fas fa-mountain"></i> Montaña y Aventura
+                  </span>
+                </label>
+              </div>
+            </div>
+            
+            <!-- Dificultad -->
+            <div class="filter-group">
+              <h4 class="filter-group__title">Nivel de Dificultad</h4>
+              <div class="filter-group__options">
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="dificultad" value="facil">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <span class="difficulty-badge difficulty-badge--easy">Fácil</span>
+                  </span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="dificultad" value="moderado">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <span class="difficulty-badge difficulty-badge--moderate">Moderado</span>
+                  </span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="dificultad" value="dificil">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">
+                    <span class="difficulty-badge difficulty-badge--hard">Difícil</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+            
+            <!-- Duración -->
+            <div class="filter-group">
+              <h4 class="filter-group__title">Duración</h4>
+              <div class="filter-group__options">
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="duracion" value="corta">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">Medio día (hasta 5h)</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="duracion" value="media">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">Día completo (5-8h)</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" name="duracion" value="larga">
+                  <span class="filter-checkbox__mark"></span>
+                  <span class="filter-checkbox__label">Expedición (+8h)</span>
+                </label>
+              </div>
+            </div>
+            
+            <!-- Precio -->
+            <div class="filter-group">
+              <h4 class="filter-group__title">Rango de Precio</h4>
+              <div class="price-range">
+                <input type="range" id="priceRange" min="0" max="100" value="100" class="price-range__slider">
+                <div class="price-range__values">
+                  <span>$0</span>
+                  <span id="priceValue">$100</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Mobile Filter Toggle -->
+            <button class="rutas-sidebar__apply btn btn--primary btn--block" id="applyFilters">
+              Aplicar Filtros
+            </button>
+          </aside>
+          
+          <!-- Main Content -->
+          <div class="rutas-content">
+            <!-- View Controls -->
+            <div class="rutas-controls">
+              <div class="rutas-controls__left">
+                <button class="rutas-controls__filter-btn" id="filterToggle">
+                  <i class="fas fa-filter"></i> Filtros
+                </button>
+                <span class="rutas-controls__count" id="rutasCount">8 rutas encontradas</span>
+              </div>
+              <div class="rutas-controls__right">
+                <div class="rutas-controls__sort">
+                  <label for="sortSelect">Ordenar por:</label>
+                  <select id="sortSelect" class="form-control form-control--sm">
+                    <option value="popular">Más populares</option>
+                    <option value="precio-asc">Precio: menor a mayor</option>
+                    <option value="precio-desc">Precio: mayor a menor</option>
+                    <option value="duracion-asc">Duración: corta a larga</option>
+                    <option value="nombre">Nombre A-Z</option>
+                  </select>
+                </div>
+                <div class="rutas-controls__view">
+                  <button class="rutas-controls__view-btn active" data-view="grid" aria-label="Vista en grilla">
+                    <i class="fas fa-th-large"></i>
+                  </button>
+                  <button class="rutas-controls__view-btn" data-view="list" aria-label="Vista en lista">
+                    <i class="fas fa-list"></i>
+                  </button>
+                  <button class="rutas-controls__view-btn" data-view="map" aria-label="Vista en mapa">
+                    <i class="fas fa-map"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Map View -->
+            <div class="rutas-map" id="rutasMap" style="display: none;">
+              <div id="map" class="rutas-map__container"></div>
+            </div>
+            
+            <!-- Routes Grid -->
+            <div class="rutas-grid" id="rutasGrid">
+              <!-- Cards will be dynamically inserted -->
+            </div>
+            
+            <!-- Empty State -->
+            <div class="rutas-empty" id="rutasEmpty" style="display: none;">
+              <div class="rutas-empty__icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <h3>No encontramos rutas</h3>
+              <p>No hay rutas que coincidan con los filtros seleccionados. Intenta ajustar tus criterios de búsqueda.</p>
+              <button class="btn btn--primary" id="resetFilters">
+                <i class="fas fa-redo"></i> Limpiar filtros
+              </button>
+            </div>
+            
+            <!-- Loading State -->
+            <div class="rutas-loading" id="rutasLoading">
+              <div class="rutas-loading__spinner"></div>
+              <p>Cargando rutas...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Route Detail Modal -->
+    <div class="modal" id="routeModal" role="dialog" aria-labelledby="routeModalTitle" aria-hidden="true">
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__container modal__container--large">
+        <button class="modal__close" data-close aria-label="Cerrar modal">
+          <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="modal__content" id="routeModalContent">
+          <!-- Content will be dynamically inserted -->
+        </div>
+      </div>
+    </div>
+    
+    <!-- Reservation Modal -->
+    <div class="modal" id="reservationModal" role="dialog" aria-labelledby="reservationModalTitle" aria-hidden="true">
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__container">
+        <button class="modal__close" data-close aria-label="Cerrar modal">
+          <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="modal__header">
+          <h2 class="modal__title" id="reservationModalTitle">Reservar Tour</h2>
+          <p class="modal__subtitle" id="reservationRouteName"></p>
+        </div>
+        
+        <div class="modal__body">
+          <form id="reservationForm" novalidate>
+            <input type="hidden" id="reservationRouteId" name="rutaId">
+            
+            <div class="form-group">
+              <label for="reservationName" class="form-label">Nombre completo *</label>
+              <input type="text" id="reservationName" name="nombre" class="form-control" required>
+              <span class="form-error">Por favor ingresa tu nombre</span>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="reservationEmail" class="form-label">Email *</label>
+                <input type="email" id="reservationEmail" name="email" class="form-control" required>
+                <span class="form-error">Ingresa un email válido</span>
+              </div>
+              <div class="form-group">
+                <label for="reservationPhone" class="form-label">Teléfono *</label>
+                <input type="tel" id="reservationPhone" name="telefono" class="form-control" required>
+                <span class="form-error">Ingresa tu número de teléfono</span>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="reservationDate" class="form-label">Fecha preferida *</label>
+                <input type="date" id="reservationDate" name="fecha" class="form-control" required>
+                <span class="form-error">Selecciona una fecha</span>
+              </div>
+              <div class="form-group">
+                <label for="reservationPeople" class="form-label">Número de personas *</label>
+                <select id="reservationPeople" name="personas" class="form-control" required>
+                  <option value="">Seleccionar</option>
+                  <option value="1">1 persona</option>
+                  <option value="2">2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6-10">6-10 personas</option>
+                  <option value="10+">Más de 10 personas</option>
+                </select>
+                <span class="form-error">Selecciona número de personas</span>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="reservationNotes" class="form-label">Notas adicionales</label>
+              <textarea id="reservationNotes" name="notas" class="form-control" rows="3" placeholder="¿Algún requerimiento especial?"></textarea>
+            </div>
+            
+            <div class="reservation-summary" id="reservationSummary">
+              <h4>Resumen de Reserva</h4>
+              <div class="reservation-summary__row">
+                <span>Ruta:</span>
+                <span id="summaryRoute">-</span>
+              </div>
+              <div class="reservation-summary__row">
+                <span>Precio por persona:</span>
+                <span id="summaryPrice">-</span>
+              </div>
+              <div class="reservation-summary__row reservation-summary__row--total">
+                <span>Total estimado:</span>
+                <span id="summaryTotal">-</span>
+              </div>
+            </div>
+            
+            <div class="form-actions">
+              <button type="button" class="btn btn--outline" data-close>Cancelar</button>
+              <button type="submit" class="btn btn--primary">
+                <i class="fas fa-check"></i> Confirmar Reserva
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <div class="footer__logo-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <span class="footer__logo-text">Eco<span>turismo</span> El Oro</span>
+          </a>
+          <p class="footer__description">
+            Descubre la biodiversidad única de El Oro a través de experiencias 
+            de turismo sostenible que benefician a las comunidades locales.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Explora</h4>
+          <ul class="footer__links">
+            <li><a href="rutas.html">Rutas Ecológicas</a></li>
+            <li><a href="biodiversidad.html">Biodiversidad</a></li>
+            <li><a href="patrimonio.html">Patrimonio Cultural</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Información</h4>
+          <ul class="footer__links">
+            <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+            <li><a href="calendario.html">Calendario de Rutas</a></li>
+            <li><a href="contacto.html#faq">Preguntas Frecuentes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4>Contacto</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Machala, El Oro, Ecuador</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+593999123456">+593 999 123 456</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@ecoturismo-eloro.com">info@ecoturismo-eloro.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Lun - Sáb: 8:00 - 18:00</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2026 Ecoturismo El Oro. Todos los derechos reservados.
+        </p>
+        <div class="footer__legal">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+  
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/rutas.js"></script>
+</body>
+</html>
